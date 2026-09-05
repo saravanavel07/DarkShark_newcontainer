@@ -1,0 +1,6 @@
+{
+  "name": "DockShark",
+  "description": "Next-generation oceanic container agent replacing Docker drawbacks with fluid visualization, intelligent mesh orchestration, animated live telemetry, smart alerts, and terminal simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
