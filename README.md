@@ -1,55 +1,56 @@
-# DockShark
+<p align="center">
+  <img src="https://raw.githubusercontent.com/saravanavel07/DarkShark_newcontainer/main/src/assets/images/dockshark_gold_logo_1788584962566.jpg" alt="Original DockShark gold shark logo" width="360" />
+</p>
+
+<h1 align="center">DockShark</h1>
+
+<p align="center"><strong>Track the swarm. Read the current. Respond like a predator.</strong></p>
+
+<p align="center">
+  <a href="https://ais-pre-ninb7ahekwsfrn4pszksdw-174758451431.asia-southeast1.run.app"><strong>🌊 Launch the live demo</strong></a>
+</p>
+
+<p align="center">
+  <img src="assets/readme-particles.svg" alt="Animated underwater particles and DockShark telemetry wave" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 19" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
 </p>
 
-<p align="center"><strong>Zero-daemon container intelligence for the oceanic edge of modern deployment.</strong></p>
+DockShark is a futuristic container-orchestration dashboard concept. It brings an oceanic visual style to container fleet monitoring, telemetry, topology, alerts, and AI-assisted operational interactions.
 
-DockShark is a futuristic container orchestration and monitoring experience built as a web application. It visualizes a high-speed, eBPF-inspired container control plane through live telemetry, animated topology, container health, and operator tools. This is an experimental interface concept; it does not replace a production container runtime.
+## ✨ Highlights
 
-## Live Demo
+- **Live-motion interface** with underwater depth, ambient glow, telemetry waves, and floating particles.
+- **Container fleet dashboard** with topology links, health indicators, and interactive controls.
+- **Operations tools** including a terminal-style agent, alerts, and chaos simulations.
+- **Responsive technology showcase** with animated technology cards.
+- **Reduced-motion support** for visitors who prefer fewer animations.
 
-[Open the deployed DockShark interface](https://ais-pre-ninb7ahekwsfrn4pszksdw-174758451431.asia-southeast1.run.app)
+> **Demo note:** The public demo is a visual concept. Treat operational metrics and container actions as simulated unless connected to a real telemetry or control backend.
 
-## Live Technology Stack
+## 🧰 Tech stack
 
-The application includes an animated technology-stack showcase beneath the dashboard. It presents medium-sized official brand marks, subtle staggered floating motion, hover highlights, responsive cards, and links to each technology's documentation. Motion respects the user's reduced-motion preference. The original marks are served by [Simple Icons](https://simpleicons.org/).
-
-| Area | Technology | Role |
+| Area | Technology | Purpose |
 |---|---|---|
-| UI | React 19 | Component-based interactive interface |
-| Language | TypeScript | Typed application and server code |
-| Build/dev server | Vite 6 | Frontend development and production bundling |
+| UI | React 19 | Interactive component-based interface |
+| Language | TypeScript | Typed frontend and server code |
+| Build tool | Vite 6 | Frontend development and bundling |
 | Styling | Tailwind CSS 4 + custom CSS | Layout, visual theme, and animations |
-| Backend | Node.js + Express 4 | HTTP server and API endpoints |
-| AI | Google Gemini (`@google/genai`) | AI-assisted operational responses |
-| Motion | Motion | Animation library available to the interface |
-| Icons | Lucide React | Interface controls and symbols |
+| Server | Node.js + Express 4 | HTTP server and API endpoints |
+| AI integration | Google GenAI SDK | Gemini-powered operational responses |
+| Motion | Motion | Interface animations |
+| Icons | Lucide React | UI icons |
 
-### Technology articles and official guides
+## 🚀 Run locally
 
-- [React: Quick Start](https://react.dev/learn)
-- [TypeScript: The Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
-- [Vite: Getting Started](https://vite.dev/guide/)
-- [Tailwind CSS: Installation](https://tailwindcss.com/docs/installation)
-- [Node.js: Learn](https://nodejs.org/en/learn)
-- [Express: Getting Started](https://expressjs.com/en/starter/hello-world.html)
-- [Gemini API: Documentation](https://ai.google.dev/gemini-api/docs)
-- [Motion for React: Documentation](https://motion.dev/docs/react)
-
-## Live Motion and Features
-
-- Animated underwater backgrounds, depth layers, particles, and ambient glow.
-- Container swarm, topology links, telemetry, and health indicators with live visual transitions.
-- Terminal-style agent responses, alerts, and incident feedback.
-- Interactive container inspection, chaos simulations, migration tools, and design controls.
-- Responsive dashboard and animated technology cards with reduced-motion support.
-
-## Getting Started
+**Requirements:** Node.js and npm.
 
 ```bash
 git clone https://github.com/saravanavel07/DarkShark_newcontainer.git
@@ -58,7 +59,7 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:3000`.
+Open [http://localhost:3000](http://localhost:3000).
 
 Build and run the production server:
 
@@ -67,17 +68,17 @@ npm run build
 npm run start
 ```
 
-## Environment Variables
+## 🔐 Environment variables
 
-For Gemini-powered operational responses, create a `.env` file in the project root:
+To enable Gemini-powered operational responses, create a `.env` file in the project root:
 
 ```env
 GEMINI_API_KEY=your_api_key_here
 ```
 
-Without a key, the app uses an internal fallback diagnostic engine for local demos.
+Without a key, the app uses its internal fallback diagnostic engine for local demos.
 
-## API Highlights
+## 🔌 API highlights
 
 ```text
 GET  /api/health
@@ -85,30 +86,13 @@ GET  /api/telemetry/stats
 POST /api/ai/agent
 ```
 
-## Project Structure
+## 🌐 Links
 
-```text
-DarkShark_newcontainer/
-├── server.ts
-├── package.json
-├── README.md
-└── src/
-    ├── App.tsx
-    ├── main.tsx
-    ├── index.css
-    └── components/
-        ├── TechStackShowcase.tsx
-        └── tech-stack.css
-```
+- **Live demo:** [Open DockShark](https://ais-pre-ninb7ahekwsfrn4pszksdw-174758451431.asia-southeast1.run.app)
+- **Project links:** [Deployment and access details](PROJECT_LINKS.md)
 
-## Notes
+## 📄 License
 
-- This is an experimental interface and concept project. Live operational data should be treated as simulated unless connected to a real telemetry or container-control backend.
-- The public demo link is provided for quick access; availability may change.
-- No license file is currently declared. Review repository permissions before redistributing the project.
+No license file is currently declared. Please review repository permissions before redistributing this project.
 
-## Author
-
-Built by [saravanavel07](https://github.com/saravanavel07).
-
-<p align="center"><strong>Track the swarm. Read the current. Respond like a predator.</strong></p>
+<p align="center"><sub>Built by <a href="https://github.com/saravanavel07">saravanavel07</a></sub></p>
